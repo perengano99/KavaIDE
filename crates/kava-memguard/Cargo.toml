@@ -1,0 +1,12 @@
+[package]
+name = "kava-memguard"
+description = "Active RAM watchdog, LSP hibernation, and idle Gradle Daemon shutdown for KavaIDE"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true

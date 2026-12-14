@@ -1,0 +1,16 @@
+[package]
+name = "helix-loader"
+description = "Minimal runtime and language config loader extracted from Helix for KavaIDE"
+version = "25.7.1"
+authors = ["Blaž Hrastnik <blaz@mxxn.io>", "Helix contributors"]
+edition = "2021"
+license = "MPL-2.0"
+rust-version = "1.90"
+repository = "https://github.com/helix-editor/helix"
+
+[dependencies]
+helix-stdx = { path = "../helix-stdx" }
+anyhow = "1"
+etcetera.workspace = true
+toml.workspace = true
+tree-house.workspace = true

@@ -1,0 +1,12 @@
+[package]
+name = "kava-git"
+description = "Minimal Git integration (status, diff, stage, commit, push) for KavaIDE"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true

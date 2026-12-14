@@ -1,0 +1,12 @@
+[package]
+name = "kava-terminal"
+description = "Multi-tab Windows ConPTY terminal (PowerShell/CMD) with Java stacktrace linking"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true

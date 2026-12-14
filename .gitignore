@@ -1,0 +1,25 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# Tauri / Frontend (Hito 1+)
+/ui/node_modules/
+/ui/dist/
+/src-tauri/target/
+/src-tauri/gen/
+
+# KavaIDE local runtime / caches
+/.kava/
+/runtime/grammars/*.dll
+/runtime/grammars/*.so
+/runtime/grammars/*.dylib
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.swp
+.vscode/
+.idea/

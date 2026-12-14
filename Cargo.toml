@@ -1,0 +1,65 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/vendor/helix-stdx",
+    "crates/vendor/helix-parsec",
+    "crates/vendor/helix-loader",
+    "crates/vendor/helix-core",
+    "crates/kava-editor",
+    "crates/kava-syntax",
+    "crates/kava-java-lsp",
+    "crates/kava-dap",
+    "crates/kava-mcp",
+    "crates/kava-terminal",
+    "crates/kava-git",
+    "crates/kava-memguard",
+]
+
+default-members = [
+    "crates/kava-editor",
+    "crates/kava-syntax",
+    "crates/kava-java-lsp",
+    "crates/kava-dap",
+    "crates/kava-mcp",
+    "crates/kava-terminal",
+    "crates/kava-git",
+    "crates/kava-memguard",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Scarletto <35026645+perengano99@users.noreply.github.com>"]
+license = "Apache-2.0"
+repository = "https://github.com/perengano99/KavaIDE"
+rust-version = "1.90"
+
+[workspace.dependencies]
+# Shared crates used by vendored helix-* crates
+tree-house = { version = "0.4", default-features = false }
+nucleo = "0.5.0"
+slotmap = "1.1.1"
+thiserror = "2.0"
+tempfile = "3.27.0"
+bitflags = "2.12"
+unicode-segmentation = "1.13"
+ropey = { version = "1.6.1", default-features = false, features = ["simd"] }
+foldhash = "0.2"
+parking_lot = "0.12"
+toml = "1.1"
+globset = "0.4"
+etcetera = "0.11"
+quickcheck = { version = "1", default-features = false }
+
+# Shared KavaIDE dependencies
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Internal workspace crates
+helix-core = { path = "crates/vendor/helix-core" }
+kava-editor = { path = "crates/kava-editor" }
+
+[profile.release]
+lto = "thin"
+strip = true

@@ -1,0 +1,19 @@
+KavaIDE
+Copyright 2026 Scarletto (perengano99)
+
+This product includes code licensed under the Apache License, Version 2.0
+(see LICENSE) for all original KavaIDE crates (`crates/kava-*`, `src-tauri/`, `ui/`).
+
+================================================================================
+Third-Party Notice: Helix Editor Core Components (MPL-2.0)
+================================================================================
+
+The directory `crates/vendor/` and Tree-sitter query files under `runtime/queries/`
+contain extracted and modified components from the Helix text editor:
+  https://github.com/helix-editor/helix
+  Copyright (c) Helix contributors
+
+Those files remain subject to the Mozilla Public License, Version 2.0 (MPL-2.0).
+The full text of the MPL-2.0 license is provided in `crates/vendor/LICENSE-MPL-2.0`.
+In accordance with MPL-2.0, modifications to those files are maintained within
+`crates/vendor/` and remain available under MPL-2.0.

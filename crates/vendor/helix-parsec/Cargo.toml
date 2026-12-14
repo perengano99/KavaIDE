@@ -1,0 +1,14 @@
+[package]
+name = "helix-parsec"
+description = "Parser combinators for Helix"
+include = ["src/**/*", "README.md"]
+version = "25.7.1"
+authors = ["Blaž Hrastnik <blaz@mxxn.io>", "Helix contributors"]
+edition = "2021"
+license = "MPL-2.0"
+rust-version = "1.90"
+categories = ["editor"]
+repository = "https://github.com/helix-editor/helix"
+homepage = "https://helix-editor.com"
+
+[dependencies]

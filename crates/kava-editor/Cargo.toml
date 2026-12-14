@@ -1,0 +1,15 @@
+[package]
+name = "kava-editor"
+description = "Non-modal Rope buffer engine and concurrent Human+Agent transaction store for KavaIDE"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+helix-core.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+thiserror.workspace = true

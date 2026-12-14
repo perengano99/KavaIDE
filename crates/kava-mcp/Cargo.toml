@@ -1,0 +1,14 @@
+[package]
+name = "kava-mcp"
+description = "Embedded MCP server bridging live Rope buffers, Tree-sitter AST, and Java LSP for external AI agents"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+kava-editor.workspace = true
+serde.workspace = true
+serde_json.workspace = true

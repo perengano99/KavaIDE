@@ -1,0 +1,13 @@
+[package]
+name = "kava-java-lsp"
+description = "Pluggable Java Language Server backend (JDT.LS primary) for KavaIDE"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
