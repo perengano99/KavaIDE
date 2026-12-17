@@ -1,0 +1,22 @@
+{
+  "id": "kava_orchid",
+  "name": "Kava Orchid Skype IDE (Tema Púrpura / Orquídea)",
+  "description": "Tonos ciruela profunda, violeta y rosa orquídea con degradados vibrantes táctiles estilo Skype.",
+  "color_scheme": "dark",
+  "colors": {
+    "background": "#15121F",
+    "surface": "#1E1A2C",
+    "elevated_bubble": "#29233B",
+    "border": "#3D3554",
+    "text_primary": "#F2EEF7",
+    "text_secondary": "#AFA7C2",
+    "accent_primary": "#B5659E",
+    "accent_secondary": "#7E6BA8",
+    "logo_cobalt": "#122CA3",
+    "logo_teal": "#0E9E9D"
+  },
+  "fonts": {
+    "ui": "'Atkinson Hyperlegible Next', system-ui, -apple-system, sans-serif",
+    "console": "'Monaspace Neon', 'Cascadia Code', Consolas, monospace"
+  }
+}

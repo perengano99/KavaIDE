@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 332" width="346" height="332">
+  <defs>
+    <linearGradient id="grad_1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2ca9"/>
+      <stop offset="100%" stop-color="#0e2fb5"/>
+    </linearGradient>
+    <linearGradient id="grad_2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#98b2ae"/>
+      <stop offset="100%" stop-color="#a8c4bf"/>
+    </linearGradient>
+    <linearGradient id="grad_3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a8c4bf"/>
+      <stop offset="100%" stop-color="#a8c4bf"/>
+    </linearGradient>
+    <linearGradient id="grad_4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a2282"/>
+      <stop offset="100%" stop-color="#0d2dac"/>
+    </linearGradient>
+    <linearGradient id="grad_5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e2fb5"/>
+      <stop offset="100%" stop-color="#0e2fb5"/>
+    </linearGradient>
+    <linearGradient id="grad_6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#038986"/>
+      <stop offset="100%" stop-color="#03aeac"/>
+    </linearGradient>
+    <linearGradient id="grad_7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#038885"/>
+      <stop offset="100%" stop-color="#03adab"/>
+    </linearGradient>
+    <linearGradient id="grad_8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081c6b"/>
+      <stop offset="100%" stop-color="#091f75"/>
+    </linearGradient>
+  </defs>
+  <polygon points="52,31 57,74 8,169 90,321 257,322 338,164 298,90 297,38 274,44 254,9 88,10 75,39" fill="#000000" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="268,47 245,14 95,15 80,41 178,79 168,141 156,148 190,161 221,149 208,142 195,78" fill="url(#grad_1)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="56,40 78,123 139,145 162,139 170,81" fill="url(#grad_2)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="290,44 199,82 214,141 234,143 292,119" fill="url(#grad_3)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="18,161 29,162 125,147 73,127 59,83" fill="url(#grad_4)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="329,158 301,107 299,107 297,124 244,146" fill="url(#grad_5)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="38,167 119,180 160,164 213,179 305,163 232,152 192,168 145,151" fill="url(#grad_6)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="44,177 132,216 176,193 231,215 309,172 208,187 160,171 118,188" fill="url(#grad_7)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="326,171 232,222 177,200 135,224 19,176 96,317 251,316" fill="url(#grad_8)" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

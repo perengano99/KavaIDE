@@ -9,7 +9,7 @@ Lightweight, Windows-native Java IDE built on Rust (`helix-core` + `tree-house`)
 - **`crates/kava-syntax`**: Incremental Tree-sitter / `tree-house` structural outline, highlights, and AST-range indexing.
 - **`crates/kava-java-lsp`**: Pluggable `JavaLspBackend` trait starting with Eclipse `JDT.LS` (JDK 8–25, Generational ZGC uncommit, FernFlower decompiler, Maven/Gradle/Unmanaged).
 - **`crates/kava-dap`**: Advanced Java debugging (`java-debug`: conditional breakpoints, expression evaluation, Hot Code Replace, remote attach) and Run/Debug Configurations.
-- **`crates/kava-mcp`**: Embedded MCP server (status-bar toggle, enabled by default) exposing token-efficient AST, Rope, LSP, and build tools to external agents.
+- **`crates/kava-mcp`**: Embedded Streamable HTTP MCP server (status-bar toggle, enabled by default) exposing token-efficient AST, Rope, LSP, and build tools to external agents ([setup & tools](docs/MCP_SETUP.md), [agent skill](.agents/skills/kava-ide/SKILL.md)).
 - **`crates/kava-terminal`**: Multi-tab Windows ConPTY (PowerShell 5.1 / CMD) with clickable Java stacktrace detection.
 - **`crates/kava-git`**: Essential Git integration (`status`, `diff`, `stage`, `commit`, `push`).
 - **`crates/kava-memguard`**: Active memory watchdog (Win32 RSS monitor, LSP hibernation, `-Xmx` profiles, idle Gradle Daemon shutdown, inactive AST/buffer eviction).

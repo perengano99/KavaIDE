@@ -6,6 +6,7 @@ IDE personal Windows-nativo enfocado 100% en Java. Reduce RAM de 4–6 GB (Intel
 - **Nombre / Repo:** `KavaIDE` (GitHub público, `perengano99/KavaIDE`).
 - **Licencia:** `Apache-2.0` para código propio; `MPL-2.0` preservada a nivel de archivo en `crates/vendor/helix-*`.
 - **Paradigma edición:** No modal (estándar). UI clásica modernizada (árbol de proyecto + editor + paneles inferiores).
+- **Distribución objetivo:** Ejecutable Windows nativo standalone (`.exe` release con frontend `ui/dist` embebido vía `custom-protocol` de Tauri v2, sin depender de servidor localhost/Node.js en runtime; instalador NSIS/MSI opcional).
 - **Alcance incluido:** Autocompletado, navegación semántica, refactorizaciones automáticas, generación de código, Run/Debug Configurations (estilo IntelliJ), decompilador + navegador `.jar`, diagnósticos en tiempo real, formateo de documento, atajos de edición/herramientas, tareas Maven/Gradle, multi-terminal Windows (PowerShell 5.1/CMD con detección clicable de stacktraces Java), highlights, documentación rápida inteligente, editor/formatter JSON, Git GUI mínima (status, diff, stage, commit, push), sintaxis auxiliar (`xml`, `json`, `yaml`, `properties`, `toml`, `gradle`/`groovy`/`kts`, `md`).
 - **Descartado:** DB/SQL client, HTTP client, plugin marketplace, soporte de otros lenguajes generales, agente IA embebido (delegado a agentes externos).
 
@@ -166,10 +167,11 @@ KavaIDE/
 - Integrar `kava-dap` conectado a `java-debug`: breakpoints simples y condicionales, step over/into/out, call stack, inspección de variables/watches, evaluación de expresiones al vuelo, *Hot Code Replace* (HCR) y attach a JVM remota.
 - Implementar `kava-git` + panel Git mínimo: archivos modificados, diff inline/panel, stage/unstage, commit y push.
 
-### Hito 4: Pulido UX, Atajos y Perfilado de Rendimiento
+### Hito 4: Pulido UX, Atajos, Perfilado y Empaquetado `.exe`
 - Sistema completo de keybindings personalizables y Command Palette.
 - Refinamiento visual del layout clásico modernizado, temas y accesibilidad.
 - Benchmarks de RAM en proyectos reales (<100, ~1,000 y >5,000 archivos Java) y ajuste fino de umbrales `kava-memguard`.
+- Compilación y empaquetado final `--release` Windows standalone (`.exe` con `ui/dist` embebido + bundle NSIS/MSI si aplica, validando ejecución independiente fuera de `cargo` y Node.js).
 
 ---
 

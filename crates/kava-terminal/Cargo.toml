@@ -9,4 +9,11 @@ repository.workspace = true
 rust-version.workspace = true
 
 [dependencies]
+anyhow.workspace = true
+parking_lot.workspace = true
+portable-pty = "0.9"
+regex.workspace = true
 serde.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

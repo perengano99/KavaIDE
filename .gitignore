@@ -11,6 +11,8 @@
 
 # KavaIDE local runtime / caches
 /.kava/
+/runtime/jdtls/
+/runtime/jdtls-workspaces/
 /runtime/grammars/*.dll
 /runtime/grammars/*.so
 /runtime/grammars/*.dylib

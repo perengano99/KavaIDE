@@ -1,0 +1,22 @@
+{
+  "id": "kava_dark",
+  "name": "Kava Dark (Tema Oscuro Clásico)",
+  "description": "Base oscura equilibrada en azul noche y pizarra con contraste óptimo para desarrollo continuo.",
+  "color_scheme": "dark",
+  "colors": {
+    "background": "#0B0D16",
+    "surface": "#131726",
+    "elevated_bubble": "#1D2338",
+    "border": "#2C344E",
+    "text_primary": "#E2E8F0",
+    "text_secondary": "#8892B0",
+    "accent_primary": "#122CA3",
+    "accent_secondary": "#0E9E9D",
+    "logo_cobalt": "#122CA3",
+    "logo_teal": "#0E9E9D"
+  },
+  "fonts": {
+    "ui": "'Atkinson Hyperlegible Next', system-ui, -apple-system, sans-serif",
+    "console": "'Monaspace Neon', 'Cascadia Code', Consolas, monospace"
+  }
+}

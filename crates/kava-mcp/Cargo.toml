@@ -9,6 +9,14 @@ repository.workspace = true
 rust-version.workspace = true
 
 [dependencies]
+anyhow.workspace = true
 kava-editor.workspace = true
+kava-java-lsp.workspace = true
+kava-syntax.workspace = true
+parking_lot.workspace = true
 serde.workspace = true
 serde_json.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

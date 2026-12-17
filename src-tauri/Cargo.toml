@@ -1,0 +1,35 @@
+[package]
+name = "kava-app"
+description = "KavaIDE Tauri v2 desktop application shell"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+kava-dap.workspace = true
+kava-editor.workspace = true
+kava-git.workspace = true
+kava-java-lsp.workspace = true
+kava-mcp.workspace = true
+kava-memguard.workspace = true
+kava-syntax.workspace = true
+kava-terminal.workspace = true
+parking_lot.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rfd = "0.15"
+tauri = { version = "2", features = [] }
+tokio.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
